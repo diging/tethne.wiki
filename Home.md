@@ -1,3 +1,3 @@
 Welcome to the tethne wiki!
 
-[User stories](stories)
+[User stories](https://github.com/diging/tethne/wiki/User-stories-and-use-cases)
